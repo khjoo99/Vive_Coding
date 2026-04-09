@@ -1,2 +1,27 @@
-# Vive_Coding
-A Windows productivity tool that restores work environments with one click and provides quick utility features.
+📌 주요 기능
+1. Scene 저장 및 관리
+작업 환경(Scene) 저장
+앱, 폴더, 최근 파일 등록 가능
+Scene 수정 및 삭제 가능
+2. Scene 실행
+버튼 한 번으로 등록된 앱 및 폴더 실행
+마지막 실행 Scene 자동 저장
+3. 퀵 툴 패널
+전체 화면 스크린샷
+스크린샷 폴더 열기
+메모장 실행
+다운로드 폴더 열기
+최근 Scene 다시 실행
+4. 템플릿 기능
+발표 / 공부 / 개발 기본 템플릿 제공
+사용자 지정 템플릿 생성 가능
+5. 최근 파일 바로가기
+Scene별 파일 빠른 접근 가능
+⚠️ 주의사항
+등록된 파일 또는 프로그램 경로가 변경되면 실행되지 않을 수 있음
+Pillow 미설치 시 스크린샷 기능 사용 불가
+🧠 개발 목적
+
+작업 환경을 매번 다시 설정해야 하는 불편함을 해결하기 위해
+버튼 한 번으로 작업 환경을 복원하고,
+필요한 도구를 즉시 사용할 수 있도록 개발되었습니다.
